@@ -1,0 +1,59 @@
+{
+  "versi": "v1.0.0",
+  "daftar_tanaman": [
+    {
+      "id": 0,
+      "nama": "Bayam Hijau",
+      "tipe_benih": "Umum",
+      "harga_jual": 32
+    },
+    {
+      "id": 1,
+      "nama": "Kangkung",
+      "tipe_benih": "Umum",
+      "harga_jual": 30
+    },
+    {
+      "id": 2,
+      "nama": "Sawi Manis",
+      "tipe_benih": "Umum",
+      "harga_jual": 35
+    },
+    {
+      "id": 3,
+      "nama": "Tomat Merah",
+      "tipe_benih": "Unggul",
+      "harga_jual": 52
+    },
+    {
+      "id": 4,
+      "nama": "Cabai Rawit",
+      "tipe_benih": "Unggul",
+      "harga_jual": 62
+    },
+    {
+      "id": 5,
+      "nama": "Terong Ungu",
+      "tipe_benih": "Unggul",
+      "harga_jual": 56
+    },
+    {
+      "id": 6,
+      "nama": "Stroberi Liar",
+      "tipe_benih": "Langka",
+      "harga_jual": 95
+    },
+    {
+      "id": 7,
+      "nama": "Bunga Matahari Emas",
+      "tipe_benih": "Langka",
+      "harga_jual": 105
+    },
+    {
+      "id": 8,
+      "nama": "Buah Naga Ungu",
+      "tipe_benih": "Langka",
+      "harga_jual": 120
+    }
+  ]
+}
